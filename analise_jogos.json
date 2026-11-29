@@ -1,6 +1,6 @@
 [
     {
-        "Partida": "Botafogo vs Bahia",
+        "Partida": "Vitoria vs Santos",
         "Exp_Gols": 2.47,
         "Prob": "44.8%"
     },
@@ -8,11 +8,6 @@
         "Partida": "Coritiba vs Flamengo",
         "Exp_Gols": 2.33,
         "Prob": "41.1%"
-    },
-    {
-        "Partida": "Vitoria vs Santos",
-        "Exp_Gols": 2.47,
-        "Prob": "44.8%"
     },
     {
         "Partida": "Mirassol vs Atletico Paranaense",
@@ -33,5 +28,20 @@
         "Partida": "Atletico Mineiro vs Vasco da Gama",
         "Exp_Gols": 2.47,
         "Prob": "44.8%"
+    },
+    {
+        "Partida": "Santos vs Botafogo",
+        "Exp_Gols": 2.47,
+        "Prob": "44.8%"
+    },
+    {
+        "Partida": "Flamengo vs Chapecoense",
+        "Exp_Gols": 2.42,
+        "Prob": "43.6%"
+    },
+    {
+        "Partida": "Palmeiras vs Coritiba",
+        "Exp_Gols": 2.18,
+        "Prob": "37.3%"
     }
 ]
